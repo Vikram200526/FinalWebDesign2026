@@ -1,0 +1,65 @@
+:root {
+  --brand-primary: #1e3a5f;     
+  --brand-accent: #e07a5f;      
+  --bg-light: #f8f9fa;
+  --text-dark: #212529;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}
+
+/* Navbar customization */
+.custom-navbar {
+  background-color: var(--brand-primary);
+}
+
+.navbar-logo {
+  height: 45px;
+  width: auto;
+}
+
+/* Hero image framing */
+.hero-img {
+  max-height: 500px;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* Journal cards */
+.journal-card {
+  border: none;
+  border-radius: 10px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.journal-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.day-badge {
+  background-color: var(--brand-accent);
+  color: #ffffff;
+}
+
+/* Takeaways styling */
+.tips-graphic {
+  max-width: 100%;
+  border-radius: 12px;
+}
+
+footer {
+  background-color: var(--brand-primary);
+  color: #ffffff;
+}
