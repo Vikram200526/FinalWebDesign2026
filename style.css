@@ -1,8 +1,8 @@
 :root {
-  --brand-primary: #1e3a5f;     
-  --brand-accent: #e07a5f;      
-  --bg-light: #f8f9fa;
-  --text-dark: #212529;
+  --brand-primary: #16324f;
+  --brand-accent: #2a9d8f;
+  --bg-light: #f5f7fa;
+  --text-dark: #1f2933;
 }
 
 body {
@@ -18,17 +18,15 @@ main {
   flex: 1;
 }
 
-/* Navbar customization */
 .custom-navbar {
   background-color: var(--brand-primary);
 }
 
 .navbar-logo {
-  height: 45px;
+  height: 44px;
   width: auto;
 }
 
-/* Hero image framing */
 .hero-img {
   max-height: 500px;
   width: 100%;
@@ -36,10 +34,10 @@ main {
   border-radius: 12px;
 }
 
-/* Journal cards */
 .journal-card {
   border: none;
   border-radius: 10px;
+  overflow: hidden;
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
@@ -48,12 +46,18 @@ main {
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
 }
 
+.journal-thumb {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
 .day-badge {
   background-color: var(--brand-accent);
   color: #ffffff;
 }
 
-/* Takeaways styling */
 .tips-graphic {
   max-width: 100%;
   border-radius: 12px;
@@ -62,4 +66,10 @@ main {
 footer {
   background-color: var(--brand-primary);
   color: #ffffff;
+}
+
+@media (max-width: 576px) {
+  .navbar-logo {
+    height: 36px;
+  }
 }
