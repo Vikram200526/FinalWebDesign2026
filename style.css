@@ -1,7 +1,8 @@
 :root {
   --brand-primary: #16324f;
   --brand-accent: #2a9d8f;
-  --bg-light: #f5f7fa;
+  --brand-secondary: #d1e1ff;
+  --bg-light: #abf3d8;
   --text-dark: #1f2933;
 }
 
@@ -39,6 +40,8 @@ main {
   border-radius: 10px;
   overflow: hidden;
   transition: transform 0.2s ease, box-shadow 0.2s ease;
+  background-color: var(--brand-secondary);
+  outline: 2px solid var(--brand-primary);
 }
 
 .journal-card:hover {
@@ -78,5 +81,10 @@ footer {
 .nav-below-brand {
   flex-basis: 100%;
   width: 100%;
+}
+
+.card-box {
+  background-color: var(--brand-secondary);
+  outline: 2px solid var(--brand-primary);
 }
 
