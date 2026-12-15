@@ -51,6 +51,7 @@ main {
   height: 220px;
   object-fit: cover;
   border-radius: 6px;
+  height: auto;
 }
 
 .day-badge {
@@ -73,3 +74,9 @@ footer {
     height: 36px;
   }
 }
+
+.nav-below-brand {
+  flex-basis: 100%;
+  width: 100%;
+}
+
